@@ -1,0 +1,114 @@
+:root {
+    /* valeurs par défaut */
+    --background-color: #FBF7FE;
+    --contrast-text: #8145B5;
+    --element-background: #F7EDFE;
+    --element-border: #D1AFEC;
+    --hovering-element: #F2E2FC;
+    --hovering-border: #BE93E4;
+    --shadow: rgba(0, 0, 0, 0.5);
+    --shadow2: rgba(0, 0, 0, 0.6);
+}
+
+/* Thème stage-1 */
+body.stage-1 {
+    --background-color: #FBF7FE;
+    --contrast-text: #8145B5;
+    --element-background: #F7EDFE;
+    --element-border: #D1AFEC;
+    --hovering-element: #F2E2FC;
+    --hovering-border: #BE93E4;
+}
+
+/* Thème stage-2 */
+body.stage-2 {
+    --background-color: #E6F7FF;
+    --contrast-text: #005580;
+    --element-background: #CCF2FF;
+    --element-border: #66D9FF;
+    --hovering-element: #B3ECFF;
+    --hovering-border: #33CCFF;
+}
+
+/* Thème stage-3 */
+body.stage-3 {
+    --background-color: #E8FFE6;
+    --contrast-text: #2D802D;
+    --element-background: #D1FFD1;
+    --element-border: #66CC66;
+    --hovering-element: #B8FFB8;
+    --hovering-border: #33B833;
+}
+
+/* Thème stage-4 */
+body.stage-4 {
+    --background-color: #FFE6E6;
+    --contrast-text: #802D2D;
+    --element-background: #FFD1D1;
+    --element-border: #FF6666;
+    --hovering-element: #FFB8B8;
+    --hovering-border: #FF3333;
+}
+
+
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--contrast-text);
+}
+
+#game {
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--contrast-text);
+}
+
+#reset {
+    background-color: var(--element-background);
+    border: 3px solid var(--element-border);
+    padding: 5px 8px;
+    border-radius: 4px;
+    color: var(--contrast-text);
+    font-family: 'Kode Mono';
+    margin: 4px;
+    box-shadow: 0 3px var(--shadow);
+}
+
+#reset:hover {
+    background-color: var(--hovering-element);
+    border-color: var(--hovering-border);
+}
+
+#reset:active {
+    box-shadow: 0 0px var(--shadow2);
+    transform: translateY(2px);
+}
+
+#game #score {
+    color: var(--contrast-text);
+    font-size: 2.2rem;
+    font-family: 'Kode Mono';
+}
+
+#buttonForm button {
+    background-color: var(--element-background);
+    border: 3px solid var(--element-border);
+    padding: 15px 50px;
+    border-radius: 4px;
+    color: var(--contrast-text);
+    font-family: 'Kode Mono';
+    box-shadow: 0 6px 1px var(--shadow);
+    outline: none;
+}
+
+#buttonForm button:hover {
+    background-color: var(--hovering-element);
+    border-color: var(--hovering-border);
+}
+
+#buttonForm button:active {
+    box-shadow: 0 2px var(--shadow2);
+    transform: translateY(4px);
+}
